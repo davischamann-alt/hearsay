@@ -7,13 +7,13 @@
    -97.7431
   ],
   "radius_km": 25,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "scanned": {
-   "press": 1059,
-   "blog": 323,
+   "press": 1382,
+   "blog": 578,
    "local": 0
   },
-  "spots": 219
+  "spots": 253
  },
  {
   "slug": "atlanta",
@@ -23,12 +23,12 @@
    -84.388
   ],
   "radius_km": 25,
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "scanned": {
-   "press": 840,
-   "blog": 419,
+   "press": 1366,
+   "blog": 743,
    "local": 0
   },
-  "spots": 170
+  "spots": 228
  }
 ]
